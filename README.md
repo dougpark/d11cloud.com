@@ -4,9 +4,8 @@ A Cloudflare Worker project serving d11cloud.com.
 
 ## Features
 
-- Time API endpoint (`/api/time`)
 - Static HTML homepage
-- Dynamic CSS styling
+- CSS styling
 - Built with TypeScript
 - Deployed to Cloudflare Workers
 
@@ -56,23 +55,11 @@ wrangler.toml       # Cloudflare Workers configuration
 tsconfig.json       # TypeScript configuration
 ```
 
-## API Endpoints
-
-### GET /api/time
-
-Returns the current server time in multiple formats:
-
-```json
-{
-  "timestamp": "2025-03-18T...",
-  "serverTime": "2025-03-18T...",
-  "unixTime": 1774000000
-}
-```
+## Endpoints
 
 ### GET / or /index.html
 
-Returns the HTML homepage with interactive time fetching.
+Returns the static HTML landing page.
 
 ## License
 
